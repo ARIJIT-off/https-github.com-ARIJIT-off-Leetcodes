@@ -1,4 +1,7 @@
-# https-github.com-ARIJIT-off-Leetcodes
+# github.com/ARIJIT-off/Leetcode-Profile
+Coding Profile of Arijit Pal 
+CSE-DataScience 
+UEM KOLKATA 
 
 
 <!---LeetCode Topics Start-->
